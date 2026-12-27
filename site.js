@@ -6,7 +6,7 @@ function setTheme(theme) {
   toggle.setAttribute('aria-pressed', theme === 'dark');
 }
 
-setTheme(root.dataset.theme || 'light');
+setTheme(root.dataset.theme || 'dark');
 toggle.addEventListener('click', () => {
   setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
   try { localStorage.setItem('theme', root.dataset.theme); } catch {}

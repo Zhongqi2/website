@@ -38,7 +38,7 @@ a:hover, a:focus-visible, h3 a:hover { color: var(--hover); }
 img { display: block; width: 100%; height: auto; border-radius: 15px; }
 [data-theme=dark] img { filter: brightness(.88); }
 h1, h2 { margin: 0; font-size: 22px; font-weight: 400; }
-#about, #news, .heading, #teaching, #service { padding: 20px; }
+#about, #news, .heading, #experience, #teaching, #service { padding: 20px; }
 #about {
   display: grid;
   grid-template-columns: 1fr 33.7%;
@@ -121,4 +121,28 @@ pre {
 #teaching ul { padding-left: 20px; margin: -8px 0 0; }
 @media (max-width: 620px) {
   .course { flex-direction: column; }
+}
+.internship {
+  display: grid;
+  grid-template-columns: 20% 1fr;
+  align-items: center;
+  gap: 6%;
+  margin: 28px 0 8px 2%;
+  line-height: 1.5;
+}
+.internship img { border-radius: 0; }
+[data-theme=dark] .internship img {
+  box-sizing: border-box;
+  background: white;
+  border-radius: 6px;
+  padding: 8px;
+}
+.role { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px; }
+.role strong { font-size: 16px; }
+.role span, .advisor { color: var(--muted); }
+.role time { color: inherit; font-weight: normal; margin: 0; }
+.internship p { margin: 10px 0 0; }
+@media (max-width: 620px) {
+  .internship { grid-template-columns: 1fr; gap: 12px; margin: 18px 0 0; }
+  .internship img { width: 120px; }
 }

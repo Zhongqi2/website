@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zhongqi Wei · Robotics</title>
+  <meta name="description" content="Zhongqi Wei, PhD student in the TRIO Lab at Carnegie Mellon University. Research on robotic manipulation, trajectory optimization and motion planning.">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light' } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header>
+    <a class="mark" href="./" aria-label="Zhongqi Wei home">ZW<span>.</span></a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <button id="theme" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <div>
+        <h1>Zhongqi Wei</h1>
+        <p>I’m a PhD student in the <a href="https://trio-cmu.github.io/trio-website/">TRIO Lab</a> at Carnegie Mellon University.</p>
+        <p>I study how robots can use contact to manipulate objects. My work combines trajectory optimization and learning-based control, with a focus on dexterous robotic hands.</p>
+        <div class="links">
+          <a href="mailto:zhongqi2@andrew.cmu.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+          <a href="https://scholar.google.com/citations?user=RHILJqoAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1 9 11-6 11 6-11 6ZM6 12v6q6 4 12 0v-6M22 10v7"/></svg>Scholar</a>
+          <a href="https://github.com/Zhongqi2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 22v-4c-4 1-4-2-6-3m12 7v-4q0-2-1-2c6-1 7-5 5-9q1-2 0-4l-4 2q-3-1-6 0L5 3q-1 2 0 4c-2 4-1 8 5 9q-1 0-1 2"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/zhongqi-wei-40a5b6332"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7m0-11v1m4 3v7m0-4a3 3 0 0 1 6 0v4"/></svg>LinkedIn</a>
+        </div>
+      </div>
+      <img class="portrait" src="images/zhongqi.jpg" alt="Zhongqi Wei" width="660" height="660">
+    </section>
+    <section id="research">
+      <div class="heading">
+        <h2>Publications</h2>
+        <div id="filters" role="group" aria-label="Show publications" hidden>
+          <button aria-pressed="true" data-filter="selected">Selected</button>
+          <button aria-pressed="false" data-filter="all">All (6)</button>
+        </div>
+      </div>
+      <article>
+        <img src="images/manipulation.png" alt="Contact-rich manipulation experiments">
+        <div>
+          <small>IROS · 2026</small>
+          <h3><a href="https://arxiv.org/abs/2604.27175">Global Sampling-Based Trajectory Optimization for Contact-Rich Manipulation via KernelSOS</a></h3>
+          <p><strong>Zhongqi Wei</strong>, Frederike Dümbgen</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2604.27175">PDF ↗</a><a href="https://arxiv.org/abs/2604.27175">arXiv ↗</a></div>
+        </div>
+      </article>
+      <article>
+        <img src="images/rokon.jpg" alt="Robotic manipulation experiments from RoKON">
+        <div>
+          <small>arXiv · 2026</small>
+          <h3><a href="https://arxiv.org/abs/2610.35458">RoKON: Efficient and Adaptive Data-Enabled Predictive Control for Robotic Manipulation</a></h3>
+          <p>Akshun Sharma, <strong>Zhongqi Wei</strong>, Buqing Ou, Frederike Dümbgen</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2610.35458">PDF ↗</a><a href="https://arxiv.org/abs/2610.35458">arXiv ↗</a></div>
+        </div>
+      </article>
+      <article class="additional"><div>
+        <small>IROS Workshop on Contact &amp; Learning · 2026</small>
+        <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=RHILJqoAAAAJ&amp;citation_for_view=RHILJqoAAAAJ:2osOgNQ5qMEC">Global Contact-Implicit Trajectory Optimization for Contact-rich Manipulation via KernelSOS ↗</a></h3>
+        <p><strong>Zhongqi Wei</strong>, Frederike Dümbgen</p>
+      </div></article>
+      <article>
+        <img src="images/arms.png" alt="Four robot arms following coordinated trajectories">
+        <div>
+          <small>Robotics: Science and Systems · 2025</small>
+          <h3><a href="https://www.roboticsproceedings.org/rss21/p099.html">Hierarchical Temporal Logic Task and Motion Planning for Multi-Robot Systems</a></h3>
+          <p><strong>Zhongqi Wei</strong>, Xusheng Luo, Changliu Liu</p>
+          <div class="links"><a href="https://www.roboticsproceedings.org/rss21/p099.pdf">PDF ↗</a><a href="https://arxiv.org/abs/2504.18899">arXiv ↗</a></div>
+        </div>
+      </article>
+      <article class="additional"><div>
+        <small>ASME Letters in Dynamic Systems and Control · 2023</small>
+        <h3><a href="https://doi.org/10.1115/1.4063602">Customizing Textile and Tactile Skins for Interactive Industrial Robots ↗</a></h3>
+        <p>Bo Ying Su, <strong>Zhongqi Wei</strong>, James McCann, Wenzhen Yuan, Changliu Liu</p>
+      </div></article>
+      <article class="additional"><div>
+        <small>IEEE CIS · 2017</small>
+        <h3><a href="https://doi.org/10.1109/iccis.2017.8274867">Development of a Virtual Teaching Pendant System for Serial Robots Based on ROS-I ↗</a></h3>
+        <p>Luping Chen, <strong>Zhongqi Wei</strong>, Fei Zhao, Tao Tao</p>
+      </div></article>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <article><div>
+        <h3><a href="https://github.com/Zhongqi2/panda_data_generation">Panda trajectory generation ↗</a></h3>
+        <p>Plan paths for a Panda robot arm with RRTConnect, refine them with GPMP2, and replay the motions in Isaac Gym.</p>
+      </div></article>
+      <article><div>
+        <h3><a href="https://github.com/Zhongqi2/Drake_CFS_Sim">Pick-and-place planning in Drake ↗</a></h3>
+        <p>A C++ planner that computes waypoints from a robot’s initial joint positions to a target pose.</p>
+      </div></article>
+    </section>
+  </main>
+  <footer>© Zhongqi Wei <a href="#about">Back to top ↑</a></footer>
+</body>
+</html>

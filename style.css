@@ -38,7 +38,7 @@ a:hover, a:focus-visible, h3 a:hover { color: var(--hover); }
 img { display: block; width: 100%; height: auto; border-radius: 15px; }
 [data-theme=dark] img { filter: brightness(.88); }
 h1, h2 { margin: 0; font-size: 22px; font-weight: 400; }
-#about, #news, .heading, #projects, #teaching, #service { padding: 20px; }
+#about, #news, .heading, #teaching, #service { padding: 20px; }
 #about {
   display: grid;
   grid-template-columns: 1fr 33.7%;

@@ -38,7 +38,7 @@ a:hover, a:focus-visible, h3 a:hover { color: var(--hover); }
 img { display: block; width: 100%; height: auto; border-radius: 15px; }
 [data-theme=dark] img { filter: brightness(.88); }
 h1, h2 { margin: 0; font-size: 22px; font-weight: 400; }
-#about, #news, .heading, #projects, footer { padding: 20px; }
+#about, #news, .heading, #projects, #service, footer { padding: 20px; }
 #about {
   display: grid;
   grid-template-columns: 1fr 33.7%;
@@ -80,16 +80,19 @@ time { font-weight: bold; color: var(--date); margin-right: 6px; }
   font-size: 13px;
 }
 #filters [aria-pressed=true] { background: rgb(66 133 244 / 85%); border-color: transparent; color: white; }
-#research article { margin: 0 4px 12px; padding: 15px 20px; }
-#research article:not(.additional) {
+#research article:not([hidden]) {
+  margin: 0 4px 12px;
   display: grid;
   grid-template-columns: 35% 1fr;
   gap: 6%;
   padding: 15px 15px 15px 30px;
+}
+#research article:not(.additional) {
   background: rgb(66 133 244 / 10%);
   border-radius: 12px;
 }
 article img { aspect-ratio: 16/10; object-fit: cover; }
+.additional img { object-fit: contain; background: white; }
 h3 { margin: 14px 0 6px; font-size: 17px; line-height: 1.4; }
 h3 a { color: var(--title); }
 #research article p { margin: 22px 0 14px; }
@@ -98,7 +101,7 @@ footer { text-align: right; font-size: 12px; }
 @media (max-width: 620px) {
   #about { display: flex; flex-direction: column-reverse; gap: 0; }
   #about img { width: min(52vw, 220px); }
-  #research article:not(.additional) { display: block; padding: 16px; margin-inline: 10px; }
+  #research article:not([hidden]) { display: block; padding: 16px; margin-inline: 10px; }
   #research article p { margin-top: 10px; }
   ul { max-height: none; }
 }

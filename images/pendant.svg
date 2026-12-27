@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <title>Virtual teaching pendant and serial robot</title>
+  <defs>
+    <pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 12 24 0 48 12 24 24Z" fill="none" stroke="#bdcddc"/>
+    </pattern>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#ffcb64"/><stop offset="1" stop-color="#e78b29"/>
+    </linearGradient>
+    <g id="joint">
+      <circle r="28" fill="#f6a83c" stroke="#bb6825" stroke-width="3"/>
+      <circle r="20" fill="#36485b"/><circle r="10" fill="#9aafc0"/>
+    </g>
+    <g id="axis">
+      <rect width="105" height="36" rx="6" fill="#c9e1fa"/>
+      <path d="M11 18h14m55 0h14m-7-7v14" stroke="#234973" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="640" height="400" fill="#e6eff7"/>
+  <rect y="224" width="640" height="176" fill="url(#grid)"/>
+  <ellipse cx="452" cy="326" rx="112" ry="23" fill="#354761" opacity=".2"/>
+  <path d="M370 303l22-56h95l22 56v18q-68 22-139 0Z" fill="#34475e"/>
+  <ellipse cx="439" cy="301" rx="69" ry="17" fill="#64788e"/>
+  <path d="M399 294v-61q40-33 80 0v61q-40 15-80 0" fill="url(#metal)"/>
+  <path d="M439 243 541 103 370 92 320 164" fill="none" stroke="#be7024" stroke-width="54" stroke-linejoin="round"/>
+  <path d="M439 243 541 103 370 92 320 164" fill="none" stroke="url(#metal)" stroke-width="48" stroke-linejoin="round"/>
+  <path d="m451 203 56-77m-4-27-96-6" stroke="#ffdc92" stroke-width="8" stroke-linecap="round"/>
+  <use href="#joint" x="439" y="243"/><use href="#joint" x="541" y="103"/><use href="#joint" x="370" y="92"/>
+  <path d="M320 164v38m-23 41v-35h46v35" fill="none" stroke="#324257" stroke-width="12"/>
+  <use href="#joint" x="320" y="164"/>
+  <path d="M268 279q54-64 108 0" fill="none" stroke="#397abf" stroke-dasharray="9 6" stroke-width="4"/>
+  <g transform="translate(45 63)">
+    <rect width="181" height="286" rx="21" fill="#22344b"/>
+    <rect x="12" y="12" width="157" height="222" rx="10" fill="#f8fbfe"/>
+    <g text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#234973">
+      <text x="90" y="47">ROS-I</text>
+      <use href="#axis" x="38" y="67"/><text x="90" y="92">X</text>
+      <use href="#axis" x="38" y="119"/><text x="90" y="144">Y</text>
+      <use href="#axis" x="38" y="171"/><text x="90" y="196">Z</text>
+    </g>
+    <circle cx="145" cy="260" r="15" fill="#f8ce51"/><circle cx="145" cy="260" r="11" fill="#dd4845"/>
+    <circle cx="35" cy="260" r="7" fill="#66d3a4"/>
+  </g>
+</svg>

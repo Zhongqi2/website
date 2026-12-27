@@ -38,7 +38,7 @@ a:hover, a:focus-visible, h3 a:hover { color: var(--hover); }
 img { display: block; width: 100%; height: auto; border-radius: 15px; }
 [data-theme=dark] img { filter: brightness(.88); }
 h1, h2 { margin: 0; font-size: 22px; font-weight: 400; }
-#about, #news, .heading, #projects, #service, footer { padding: 20px; }
+#about, #news, .heading, #projects, #teaching, #service, footer { padding: 20px; }
 #about {
   display: grid;
   grid-template-columns: 1fr 33.7%;
@@ -66,7 +66,7 @@ button { cursor: pointer; color: inherit; }
 #theme:hover { background: var(--button); color: var(--text); }
 svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
 [data-theme=light] svg:last-child, [data-theme=dark] svg:first-child { display: none; }
-ul { list-style: none; padding: 0; max-height: 200px; overflow: auto; }
+#news ul { list-style: none; padding: 0; max-height: 200px; overflow: auto; }
 li { line-height: 1.6; margin-bottom: 12px; }
 time { font-weight: bold; color: var(--date); margin-right: 6px; }
 .heading span { background: rgb(66 133 244 / 25%); border-radius: 4px; padding: 1px 5px; }
@@ -103,7 +103,7 @@ footer { text-align: right; font-size: 12px; }
   #about img { width: min(52vw, 220px); }
   #research article:not([hidden]) { display: block; padding: 16px; margin-inline: 10px; }
   #research article p { margin-top: 10px; }
-  ul { max-height: none; }
+  #news ul { max-height: none; }
 }
 details { display: inline; }
 summary { display: inline; cursor: pointer; color: var(--link); }
@@ -117,3 +117,9 @@ pre {
   font-size: 12px;
 }
 #research article > div { min-width: 0; }
+.course { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; line-height: 1.6; }
+.course time { white-space: nowrap; margin: 0; }
+#teaching ul { padding-left: 20px; margin: -8px 0 0; }
+@media (max-width: 620px) {
+  .course { flex-direction: column; }
+}

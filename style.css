@@ -101,7 +101,7 @@ time { font-weight: bold; color: var(--date); margin-right: 6px; }
   border-radius: 12px;
 }
 article img { aspect-ratio: 16/10; object-fit: cover; }
-article img.textile-process { aspect-ratio: auto; object-fit: contain; align-self: center; }
+article img.textile-process, article img.workshop-diagram { aspect-ratio: auto; object-fit: contain; align-self: center; }
 .additional img { object-fit: contain; background: white; }
 .additional img.motion-planning { object-fit: cover; }
 h3 { margin: 14px 0 6px; font-size: 17px; line-height: 1.4; }

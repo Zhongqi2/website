@@ -35,7 +35,9 @@ body {
 }
 a { color: var(--link); text-decoration: none; }
 a:hover, a:focus-visible, h3 a:hover { color: var(--hover); }
-img { display: block; width: 100%; height: auto; border-radius: 15px; }
+img, article video { display: block; width: 100%; height: auto; border-radius: 15px; }
+article video { pointer-events: none; }
+.kernelsos-demo { width: 80%; margin-inline: auto; align-self: center; }
 [data-theme=dark] img { filter: brightness(.88); }
 h1, h2 { margin: 0; font-size: 22px; font-weight: 400; }
 main { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 24px; padding-block: 20px; }
@@ -48,6 +50,9 @@ main { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 24px; padd
   align-items: center;
 }
 h1 { padding-top: 20px; font-size: 32px; }
+#about p:not(.social) { text-align: justify; text-align-last: left; }
+.job-market { color: #b22222; }
+[data-theme=dark] .job-market { color: #ff7373; }
 h1, .social, .email { text-align: center; }
 .portrait { margin: 0; }
 .portrait img { margin-inline: auto; }
@@ -83,7 +88,7 @@ time { font-weight: bold; color: var(--date); margin-right: 6px; }
   font-size: 13px;
 }
 #filters [aria-pressed=true] { background: rgb(66 133 244 / 85%); border-color: transparent; color: white; }
-#research article:not([hidden]) {
+#research article:not([hidden]), #projects article {
   margin: 0 4px;
   display: grid;
   grid-template-columns: 35% 1fr;
@@ -96,15 +101,23 @@ time { font-weight: bold; color: var(--date); margin-right: 6px; }
   border-radius: 12px;
 }
 article img { aspect-ratio: 16/10; object-fit: cover; }
+article img.textile-process { aspect-ratio: auto; object-fit: contain; align-self: center; }
 .additional img { object-fit: contain; background: white; }
+.additional img.motion-planning { object-fit: cover; }
 h3 { margin: 14px 0 6px; font-size: 17px; line-height: 1.4; }
 h3 a { color: var(--title); }
 #research article p { margin: 22px 0 14px; }
 em { font-weight: 700; }
+#projects h2 { padding-inline: 20px; }
+#projects article { align-items: center; padding-bottom: 0; }
+#projects h3 { margin-top: 0; color: var(--title); }
+#projects .collaborators { color: var(--muted); margin: 0; }
+#projects p:last-child { margin: 10px 0 0; line-height: 1.5; text-align: justify; text-align-last: left; }
 @media (max-width: 620px) {
   #about { display: flex; flex-direction: column-reverse; gap: 0; }
   #about img { width: min(52vw, 220px); }
-  #research article:not([hidden]) { display: block; padding: 16px; margin-inline: 10px; }
+  #research article:not([hidden]), #projects article { display: block; padding: 16px; margin-inline: 10px; }
+  #projects h3 { margin-top: 12px; }
   #research article p { margin-top: 10px; }
   #news ul { max-height: none; }
 }
@@ -122,7 +135,6 @@ pre {
 #research article > div { min-width: 0; }
 .course { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; line-height: 1.6; }
 .course time { white-space: nowrap; margin: 0; }
-#teaching ul { padding-left: 20px; margin: -8px 0 0; }
 @media (max-width: 620px) {
   .course { flex-direction: column; }
 }
@@ -164,3 +176,8 @@ pre {
 }
 
 footer { padding: 0 20px 12px; text-align: right; font-size: 12px; color: var(--muted); }
+
+.internship img.midea-logo { width: 125%; margin-left: -10%; aspect-ratio: 3 / 1; object-fit: cover; object-position: 50% 36%; padding: 0; }
+@media (max-width: 620px) {
+  .internship img.midea-logo { width: min(180px, 100%); margin-left: 0; }
+}

@@ -6,6 +6,6 @@ Edit the biography, links and publication entries in index.html. The Selected vi
 
 The portrait and bio details come from [TRIO Lab](https://trio-cmu.github.io/trio-website/members/zhongqi-wei.html). Figures come from [KernelSOS](https://arxiv.org/abs/2604.27175), [RoKON](https://arxiv.org/abs/2610.35458) and [multi-robot planning](https://arxiv.org/abs/2504.18899).
 
-For https://zhongqiwei.github.io/website/ the repository must be ZhongqiWei/website. Use GitHub Pages with the main branch and root directory as publishing source. All assets use relative paths.
+GitHub Pages serves [the website](https://zhongqi2.github.io/website/) from the root of the main branch in [Zhongqi2/website](https://github.com/Zhongqi2/website). All assets use relative paths.
 
-The workshop thumbnail uses figure 4 of the related [KernelSOS preprint](https://arxiv.org/pdf/2604.27175). The textile thumbnail shows assembly and calibration from figure 1 of the [tactile skins paper](https://arxiv.org/pdf/2308.03072). The virtual teaching pendant thumbnail is an original schematic illustration.
+The workshop thumbnail uses figure 4 of the related [KernelSOS preprint](https://arxiv.org/pdf/2604.27175). The textile thumbnail shows the controller diagram for the [tactile skins paper](https://arxiv.org/pdf/2308.03072). The virtual teaching pendant thumbnail uses the author-provided ROS-I simulation figure.

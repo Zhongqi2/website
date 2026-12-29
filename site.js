@@ -26,3 +26,9 @@ for (const button of filters.children) {
   button.addEventListener('click', () => showPapers(button.dataset.filter));
 }
 showPapers('selected');
+
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  for (const demo of document.querySelectorAll('article video')) {
+    demo.autoplay = true;
+  }
+}
